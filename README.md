@@ -32,6 +32,7 @@ Every planner should ask this first:
 * An honest timeline, checked against reference/.
 * A foundation week, then a weekly practice split.
 * A way to measure progress against your own baseline.
+* What to do if you get stuck.
 * When to see a physio and when to see a PGA teacher.
 * Dated milestones.
 * Exactly three things to do in the next seven days.
