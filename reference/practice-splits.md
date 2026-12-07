@@ -25,3 +25,5 @@ The first week overrides these splits for everyone. See first-week.md.
 * Under 2 hours a week: the year will stretch. Say so honestly. Do not give a figure.
 
 The putting drill is the clock drill. See clock-drill.md.
+
+The 100 yard drill is the sign drill. See sign-drill.md.

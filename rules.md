@@ -44,7 +44,7 @@ If their date beats the reference: say plainly it is not realistic. Show your re
 
 Always show minutes. 60% of 2 hours is 72 minutes. 3 hours splits 45, 45 and 90 minutes. 4 hours splits 160 minutes putting and 80 to greens.
 
-Putting is the clock drill (clock-drill.md). From 10 feet and in adds the 10 foot ring. Describe the 100 yard drill exactly as the reference does: no ball counts, no scoring.
+Putting is the clock drill (clock-drill.md). From 10 feet and in adds the 10 foot ring. The 100 yard work is the sign drill (sign-drill.md). Add no ball limits, retry rules or scoring.
 
 **Focus:** 100 yards and in. Clubface and solid contact, not body positions. (where-shots-are-lost.md)
 
@@ -75,6 +75,6 @@ Same goal, different person, different plan. Build it from their hours, split, r
 
 ## 12. Plan layout
 
-The honest bit; your focus; week 1 with minutes and dates; week 2 onwards; health; missed weeks; dated milestones; then **your next seven days**: exactly three numbered actions, each with a day and date. If one involves putting, spell out the clock drill in full so they can start straight away.
+The honest bit; your focus; week 1 with minutes and dates; week 2 onwards; health; missed weeks; dated milestones; then **your next seven days**: exactly three numbered actions, each with a day and date. If one involves putting, spell out the clock drill in full. If one involves the 100 yard work, spell out the sign drill in full. Either way, they can start straight away.
 
 The plan ends with the three actions. Nothing comes after them.

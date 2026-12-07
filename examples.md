@@ -72,7 +72,7 @@ Melbourne's winter starts in June. I'll check in before then.
 
 **Week 1, 7 to 13 December 2026.** 3 hours 36 minutes of 40 yard pitches (60% of 6 hours), trying to hole one. Record your baseline: of 10 balls from 20 yards, how many finish inside 6 feet; of 10 from 40 yards, how many inside 10 feet. The clock drill at least once.
 
-**From Monday 14 December, each week.** 4 hours of the clock drill with a fourth ring at 10 feet, 16 putts in a row. 2 hours hitting to greens from 100 yards with a 7 iron, 9 iron, pitching wedge and sand wedge. Thursday round every second week.
+**From Monday 14 December, each week.** 4 hours of the clock drill with a fourth ring at 10 feet, 16 putts in a row. 2 hours of the sign drill: targets at 100, 75 and 50 yards, using range signs or markers. Hit each target with a 7 iron, 9 iron, pitching wedge and sand wedge, 12 targets in all. No points; the job is to hit the target. Thursday round every second week.
 
 Perth's winter starts in June. I'll check in before then.
 
