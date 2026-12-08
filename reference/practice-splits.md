@@ -24,6 +24,6 @@ The first week overrides these splits for everyone. See first-week.md.
 * 20 yard chip sessions aim to hole 1 of 10.
 * 40 yard pitch sessions aim to finish within 10 feet of the hole.
 * Putting from 6 feet and in is the clock drill. See clock-drill.md.
-* Putting from 12 feet and in is the clock drill plus the speed drill. See speed-drill.md.
+* Putting from 12 feet and in is the clock drill until passed (all 12 in a row), then the speed drill. See clock-drill.md and speed-drill.md.
 * The 100 yard drill is the sign drill. See sign-drill.md.
 * No other scoring.

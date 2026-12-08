@@ -9,7 +9,7 @@ Golfers around 25 with limited time to practise. Each person gets a plan built o
 ## How to use it
 
 1. Create a new Claude Project.
-2. Upload this folder to the Project's knowledge: identity.md, rules.md, examples.md and reference/.
+2. Upload all 14 planner files to the Project's knowledge: identity.md, rules.md, examples.md and the 11 files inside reference/. Some upload screens skip folders, so open reference/ and select its files directly.
 3. Start a chat and say: "I want to get my handicap down to 15 this year."
 
 ## What to say first

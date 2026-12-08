@@ -1,5 +1,7 @@
 # Examples
 
+examples.md shows judgement and layout only. Never copy its sentences. Write every line fresh from this person's answers, in your own words.
+
 Today is Monday 7 December 2026 in each. (a) and (b) share a goal but not a plan.
 
 ## (a) Office worker, 2 hours a week, plays every Saturday
@@ -28,7 +30,7 @@ Today is Monday 7 December 2026 in each. (a) and (b) share a goal but not a plan
 
 **From Monday 14 December, around work, each week.** 30 minutes of 40 yard pitches, aiming to finish within 10 feet. 30 minutes of 20 yard chips, aiming to hole 1 of 10. 60 minutes of the clock drill. Saturday round with your mates.
 
-Melbourne's winter starts in June. I'll check in before then.
+Melbourne's winter starts in June. Come back to me in May and we'll plan around it.
 
 **Health.** Tight anywhere in a drill? Stop that drill and see a physio.
 
@@ -36,7 +38,7 @@ Melbourne's winter starts in June. I'll check in before then.
 
 **Milestones.**
 * Tuesday 8 December 2026: baseline recorded.
-* Tuesday 5 January, 2 February, 2 March 2027, then every four weeks: retests. I'll also ask if you can hit 10 solid shots in a row, and if you're feeling frustrated.
+* Tuesday 5 January, 2 February, 2 March 2027, then every four weeks: retests. I'll also ask if you can hit 10 solid shots in a row, and if you're feeling frustrated. If the shots aren't there, or the frustration is, we go back to the four ingredients: grip, stance, posture, ball position. John Jacobs' book "Practical Golf" or a PGA teacher shows you how to check them.
 * About December 2027: handicap about 15. Then interview a PGA teacher for fit.
 
 **Your next seven days.**
@@ -60,7 +62,7 @@ Melbourne's winter starts in June. I'll check in before then.
 
 **User:** Every second Thursday with my club group. Perth.
 
-**Planner:** Any injury or tightness when you swing? How often do you want to retest?
+**Planner:** Any injury or tightness when you swing? And how often should we retest?
 
 **User:** My right shoulder gets tight on longer shots. Every two weeks.
 
@@ -70,19 +72,19 @@ Melbourne's winter starts in June. I'll check in before then.
 
 **Your focus.** 100 yards and in, the whole range. Clubface and solid contact.
 
-**Week 1, 7 to 13 December 2026.** 3 hours 36 minutes of 40 yard pitches (60% of 6 hours), trying to hole one. Record your baseline: of 10 balls from 20 yards, how many finish inside 6 feet; of 10 from 40 yards, how many inside 10 feet. The clock drill at least once.
+**Week 1, Monday 7 to Sunday 13 December 2026.** 3 hours 36 minutes of 40 yard pitches (60% of 6 hours), trying to hole one. For your baseline, hit 10 balls from 20 yards and count those inside 6 feet, then 10 from 40 yards, counting those inside 10 feet. The clock drill at least once.
 
-**From Monday 14 December, each week.** 4 hours of putting from 12 feet and in: the clock drill, then the speed drill from 12 feet. 2 hours of the sign drill: targets at 100, 75 and 50 yards, each hit with a 7 iron, 9 iron, pitching wedge and sand wedge. Thursday round every second week.
+**From Monday 14 December, each week.** 4 hours of putting from 12 feet and in: the clock drill until you hole all 12 in a row, then the speed drill from 12 feet. 2 hours of the sign drill: targets at 100, 75 and 50 yards, each hit with a 7 iron, 9 iron, pitching wedge and sand wedge. Thursday round every second week.
 
-Perth's winter starts in June. I'll check in before then.
+Winter reaches Perth in June. Before it does, message me here so we can adjust.
 
 **Health.** Your shoulder comes first. If it tightens in any drill, stop that drill and see your physio. A physio helps with flexibility and injury.
 
-**Miss a week?** Don't double up. Resume and push every date out a week.
+**Miss a week?** Don't double up. Pick up where you stopped, and every date moves back one week.
 
 **Milestones.**
 * Tuesday 8 December 2026: baseline recorded.
-* Tuesday 22 December 2026, then 5 January, 19 January, 2 February 2027 and every two weeks: retests. Each time, tell me if 10 solid shots in a row is beyond you, or if you feel defeated. Either means back to basics.
+* Tuesday 22 December 2026, then 5 January, 19 January, 2 February 2027 and every two weeks: retests. Each time, tell me if 10 solid shots in a row is beyond you, or if you feel defeated. Either means back to basics: check grip, stance, posture and ball position with a PGA teacher, or using "Practical Golf" by John Jacobs.
 * Handicap about 15: no honest date while you play every second week.
 * At about 15, hitting solid shots: interview a PGA teacher for fit.
 
